@@ -12,3 +12,5 @@ NODE_ENV=development
 9. npm i
 10. npm run start:dev
 11. Voila ! We are up and running
+    ORRRRRRR
+Go to the URL: https://cli-dd-z1bs.vercel.app/
